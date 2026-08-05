@@ -1,3 +1,5 @@
 __pycache__
 myenv
 dataset
+machine-learning-app/backend/node_modules
+machine-learning-app/ml-react-predictor/node_modules
